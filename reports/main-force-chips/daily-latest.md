@@ -1,86 +1,86 @@
-# 主力籌碼買超每日追蹤｜2026-11-30
+# 主力籌碼買超每日追蹤｜2026-12-03
 
-- 整體證據狀態：已確認；30 筆結構與公式均已由獨立驗證器確認。
+- 整體證據狀態：部分或代理；30 筆結構與公式均已由獨立驗證器確認。
 
 ## 上市主力買超前15名
 
 | 市場 | 名次 | 代碼 | 名稱 | 證券類型 | 收盤價 | 今日收盤漲跌幅 | 主力買超量（張） | 成交量（張） | 買超量 ÷ 成交量百分比 | 星等 | 股本占比 |
 |---|---:|---|---|---|---:|---:|---:|---:|---:|:---:|---:|
-| 上市 | 1 | 00685L | 群益臺灣加權正2 | leveraged_etf | 8.91 | +8.92% | 115442 | 531702.158 | 21.71% | ★★★★★ | 0.9830% |
-| 上市 | 2 | 00631L | 元大台灣50正2 | leveraged_etf | 27.73 | +9.17% | 107887 | 583098.616 | 18.50% | ★★★★ | 0.9537% |
-| 上市 | 3 | 00981A | 主動統一台股增長 | active_etf | 23.04 | +6.77% | 78159 | 474763.361 | 16.46% | ★★★★ | 0.6097% |
-| 上市 | 4 | 00403A | 主動統一升級50 | active_etf | 8.32 | +5.99% | 77878 | 183709.481 | 42.39% | ★★★★★ | 0.5167% |
-| 上市 | 5 | 0050 | 元大台灣50 | etf | 96.9 | +4.87% | 62016 | 182808.808 | 33.92% | ★★★★★ | 0.2333% |
-| 上市 | 6 | 1802 | 台玻 | ordinary_stock | 62 | +9.93% | 38542 | 215104.869 | 17.92% | ★★★★ | 1.3254% |
-| 上市 | 7 | 2618 | 長榮航 | ordinary_stock | 49.95 | +9.90% | 27078 | 111623.007 | 24.26% | ★★★★★ | 0.5014% |
-| 上市 | 8 | 3481 | 群創 | ordinary_stock | 35.45 | +8.91% | 22858 | 122352.702 | 18.68% | ★★★★ | 0.2861% |
-| 上市 | 9 | 00400A | 主動國泰動能高息 | active_etf | 11.75 | +6.53% | 19180 | 51210.909 | 37.45% | ★★★★★ | 0.7386% |
-| 上市 | 10 | 2303 | 聯電 | ordinary_stock | 91.6 | +4.69% | 17258 | 163275.246 | 10.57% | ★★★ | 0.1373% |
-| 上市 | 11 | 009816 | 凱基台灣TOP50 | etf | 14.21 | +3.95% | 15702 | 124696.708 | 12.59% | ★★★ | 0.1002% |
-| 上市 | 12 | 2409 | 友達 | ordinary_stock | 26.2 | +5.22% | 15294 | 109011.914 | 14.03% | ★★★ | 0.2026% |
-| 上市 | 13 | 00405A | 主動富邦台灣龍耀 | active_etf | 6.8 | +6.58% | 15038 | 37289.003 | 40.33% | ★★★★★ | 0.5020% |
-| 上市 | 14 | 00991A | 主動復華未來50 | active_etf | 13.25 | +7.55% | 14434 | 191531.741 | 7.54% | ★★ | 0.2789% |
-| 上市 | 15 | 2002 | 中鋼 | ordinary_stock | 18.45 | +6.96% | 14020 | 66447.373 | 21.10% | ★★★★★ | 0.0891% |
+| 上市 | 1 | 00406A | 主動中信台灣收益 | active_etf | 7.21 | +5.10% | 197457 | 604730.319 | 32.65% | ★★★★★ | 0.7450% |
+| 上市 | 2 | 00685L | 群益臺灣加權正2 | leveraged_etf | 9.35 | +4.12% | 82269 | 390372.164 | 21.07% | ★★★★★ | 0.7087% |
+| 上市 | 3 | 00981A | 主動統一台股增長 | active_etf | 24.15 | +5.46% | 77569 | 293132.366 | 26.46% | ★★★★★ | 0.6134% |
+| 上市 | 4 | 00403A | 主動統一升級50 | active_etf | 8.71 | +4.69% | 56397 | 144181.324 | 39.12% | ★★★★★ | 0.3755% |
+| 上市 | 5 | 00631L | 元大台灣50正2 | leveraged_etf | 29.02 | +3.87% | 52157 | 360772.179 | 14.46% | ★★★ | 0.4722% |
+| 上市 | 6 | 0050 | 元大台灣50 | etf | 99.2 | +1.95% | 28497 | 94145.212 | 30.27% | ★★★★★ | 0.1072% |
+| 上市 | 7 | 00400A | 主動國泰動能高息 | active_etf | 12.32 | +5.21% | 15797 | 37156.521 | 42.51% | ★★★★★ | 0.6099% |
+| 上市 | 8 | 2409 | 友達 | ordinary_stock | 26.8 | +3.47% | 14907 | 96043.339 | 15.52% | ★★★★ | 0.1975% |
+| 上市 | 9 | 00405A | 主動富邦台灣龍耀 | active_etf | 7.13 | +5.32% | 14337 | 48812.379 | 29.37% | ★★★★★ | 0.4791% |
+| 上市 | 10 | 2355 | 敬鵬 | ordinary_stock | 76.7 | +9.89% | 13096 | 84209.84 | 15.55% | ★★★★ | 3.2946% |
+| 上市 | 11 | 00991A | 主動復華未來50 | active_etf | 13.88 | +5.47% | 11035 | 68940.279 | 16.01% | ★★★★ | 0.2229% |
+| 上市 | 12 | 3481 | 群創 | ordinary_stock | 37 | +3.93% | 10387 | 79943.908 | 12.99% | ★★★ | 0.1300% |
+| 上市 | 13 | 6770 | 力積電 | ordinary_stock | 54.8 | +3.79% | 10382 | 51388.53 | 20.20% | ★★★★★ | 0.2200% |
+| 上市 | 14 | 00992A | 主動群益科技創新 | active_etf | 14.19 | +6.69% | 9330 | 63586.447 | 14.67% | ★★★ | 0.2903% |
+| 上市 | 15 | 00896 | 中信綠能及電動車 | etf | 24.03 | +3.62% | 8048 | 12538.08 | 64.19% | ★★★★★ | 1.5406% |
 
 ### 上市證據與分母稽核
 
 | 代碼 | 證據狀態 | 排行日期 | 行情日期 | 分母日期 | 排行來源 | 行情來源 | 分母來源 |
 |---|---|---|---|---|---|---|---|
-| 00685L | 已確認 | 2026-11-30 | 2026-11-30 | 2026-11-30 | https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgk.djhtm?A=F&B=0&C=1 | https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261130&type=ALLBUT0999&response=json | https://openapi.twse.com.tw/v1/opendata/t187ap47_L |
-| 00631L | 已確認 | 2026-11-30 | 2026-11-30 | 2026-11-30 | https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgk.djhtm?A=F&B=0&C=1 | https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261130&type=ALLBUT0999&response=json | https://openapi.twse.com.tw/v1/opendata/t187ap47_L |
-| 00981A | 已確認 | 2026-11-30 | 2026-11-30 | 2026-11-30 | https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgk.djhtm?A=F&B=0&C=1 | https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261130&type=ALLBUT0999&response=json | https://openapi.twse.com.tw/v1/opendata/t187ap47_L |
-| 00403A | 已確認 | 2026-11-30 | 2026-11-30 | 2026-11-30 | https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgk.djhtm?A=F&B=0&C=1 | https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261130&type=ALLBUT0999&response=json | https://openapi.twse.com.tw/v1/opendata/t187ap47_L |
-| 0050 | 已確認 | 2026-11-30 | 2026-11-30 | 2026-11-30 | https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgk.djhtm?A=F&B=0&C=1 | https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261130&type=ALLBUT0999&response=json | https://openapi.twse.com.tw/v1/opendata/t187ap47_L |
-| 1802 | 已確認 | 2026-11-30 | 2026-11-30 | 2026-11-30 | https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgk.djhtm?A=F&B=0&C=1 | https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261130&type=ALLBUT0999&response=json | https://openapi.twse.com.tw/v1/opendata/t187ap03_L |
-| 2618 | 已確認 | 2026-11-30 | 2026-11-30 | 2026-11-30 | https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgk.djhtm?A=F&B=0&C=1 | https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261130&type=ALLBUT0999&response=json | https://openapi.twse.com.tw/v1/opendata/t187ap03_L |
-| 3481 | 已確認 | 2026-11-30 | 2026-11-30 | 2026-11-30 | https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgk.djhtm?A=F&B=0&C=1 | https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261130&type=ALLBUT0999&response=json | https://openapi.twse.com.tw/v1/opendata/t187ap03_L |
-| 00400A | 已確認 | 2026-11-30 | 2026-11-30 | 2026-11-30 | https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgk.djhtm?A=F&B=0&C=1 | https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261130&type=ALLBUT0999&response=json | https://openapi.twse.com.tw/v1/opendata/t187ap47_L |
-| 2303 | 已確認 | 2026-11-30 | 2026-11-30 | 2026-11-30 | https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgk.djhtm?A=F&B=0&C=1 | https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261130&type=ALLBUT0999&response=json | https://openapi.twse.com.tw/v1/opendata/t187ap03_L |
-| 009816 | 已確認 | 2026-11-30 | 2026-11-30 | 2026-11-30 | https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgk.djhtm?A=F&B=0&C=1 | https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261130&type=ALLBUT0999&response=json | https://openapi.twse.com.tw/v1/opendata/t187ap47_L |
-| 2409 | 已確認 | 2026-11-30 | 2026-11-30 | 2026-11-30 | https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgk.djhtm?A=F&B=0&C=1 | https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261130&type=ALLBUT0999&response=json | https://openapi.twse.com.tw/v1/opendata/t187ap03_L |
-| 00405A | 已確認 | 2026-11-30 | 2026-11-30 | 2026-11-30 | https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgk.djhtm?A=F&B=0&C=1 | https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261130&type=ALLBUT0999&response=json | https://openapi.twse.com.tw/v1/opendata/t187ap47_L |
-| 00991A | 已確認 | 2026-11-30 | 2026-11-30 | 2026-11-30 | https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgk.djhtm?A=F&B=0&C=1 | https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261130&type=ALLBUT0999&response=json | https://openapi.twse.com.tw/v1/opendata/t187ap47_L |
-| 2002 | 已確認 | 2026-11-30 | 2026-11-30 | 2026-11-30 | https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgk.djhtm?A=F&B=0&C=1 | https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261130&type=ALLBUT0999&response=json | https://openapi.twse.com.tw/v1/opendata/t187ap03_L |
+| 00406A | 部分或代理 | 2026-12-03 | 2026-12-03 | 2026-12-02 | https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgk.djhtm?A=F&B=0&C=1 | https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261203&type=ALLBUT0999&response=json | https://openapi.twse.com.tw/v1/opendata/t187ap47_L |
+| 00685L | 部分或代理 | 2026-12-03 | 2026-12-03 | 2026-12-02 | https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgk.djhtm?A=F&B=0&C=1 | https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261203&type=ALLBUT0999&response=json | https://openapi.twse.com.tw/v1/opendata/t187ap47_L |
+| 00981A | 部分或代理 | 2026-12-03 | 2026-12-03 | 2026-12-02 | https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgk.djhtm?A=F&B=0&C=1 | https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261203&type=ALLBUT0999&response=json | https://openapi.twse.com.tw/v1/opendata/t187ap47_L |
+| 00403A | 部分或代理 | 2026-12-03 | 2026-12-03 | 2026-12-02 | https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgk.djhtm?A=F&B=0&C=1 | https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261203&type=ALLBUT0999&response=json | https://openapi.twse.com.tw/v1/opendata/t187ap47_L |
+| 00631L | 部分或代理 | 2026-12-03 | 2026-12-03 | 2026-12-02 | https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgk.djhtm?A=F&B=0&C=1 | https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261203&type=ALLBUT0999&response=json | https://openapi.twse.com.tw/v1/opendata/t187ap47_L |
+| 0050 | 部分或代理 | 2026-12-03 | 2026-12-03 | 2026-12-02 | https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgk.djhtm?A=F&B=0&C=1 | https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261203&type=ALLBUT0999&response=json | https://openapi.twse.com.tw/v1/opendata/t187ap47_L |
+| 00400A | 部分或代理 | 2026-12-03 | 2026-12-03 | 2026-12-02 | https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgk.djhtm?A=F&B=0&C=1 | https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261203&type=ALLBUT0999&response=json | https://openapi.twse.com.tw/v1/opendata/t187ap47_L |
+| 2409 | 部分或代理 | 2026-12-03 | 2026-12-03 | 2026-12-02 | https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgk.djhtm?A=F&B=0&C=1 | https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261203&type=ALLBUT0999&response=json | https://openapi.twse.com.tw/v1/opendata/t187ap03_L |
+| 00405A | 部分或代理 | 2026-12-03 | 2026-12-03 | 2026-12-02 | https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgk.djhtm?A=F&B=0&C=1 | https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261203&type=ALLBUT0999&response=json | https://openapi.twse.com.tw/v1/opendata/t187ap47_L |
+| 2355 | 部分或代理 | 2026-12-03 | 2026-12-03 | 2026-12-02 | https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgk.djhtm?A=F&B=0&C=1 | https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261203&type=ALLBUT0999&response=json | https://openapi.twse.com.tw/v1/opendata/t187ap03_L |
+| 00991A | 部分或代理 | 2026-12-03 | 2026-12-03 | 2026-12-02 | https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgk.djhtm?A=F&B=0&C=1 | https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261203&type=ALLBUT0999&response=json | https://openapi.twse.com.tw/v1/opendata/t187ap47_L |
+| 3481 | 部分或代理 | 2026-12-03 | 2026-12-03 | 2026-12-02 | https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgk.djhtm?A=F&B=0&C=1 | https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261203&type=ALLBUT0999&response=json | https://openapi.twse.com.tw/v1/opendata/t187ap03_L |
+| 6770 | 部分或代理 | 2026-12-03 | 2026-12-03 | 2026-12-02 | https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgk.djhtm?A=F&B=0&C=1 | https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261203&type=ALLBUT0999&response=json | https://openapi.twse.com.tw/v1/opendata/t187ap03_L |
+| 00992A | 部分或代理 | 2026-12-03 | 2026-12-03 | 2026-12-02 | https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgk.djhtm?A=F&B=0&C=1 | https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261203&type=ALLBUT0999&response=json | https://openapi.twse.com.tw/v1/opendata/t187ap47_L |
+| 00896 | 部分或代理 | 2026-12-03 | 2026-12-03 | 2026-12-02 | https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgk.djhtm?A=F&B=0&C=1 | https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261203&type=ALLBUT0999&response=json | https://openapi.twse.com.tw/v1/opendata/t187ap47_L |
 
 ## 上櫃主力買超前15名
 
 | 市場 | 名次 | 代碼 | 名稱 | 證券類型 | 收盤價 | 今日收盤漲跌幅 | 主力買超量（張） | 成交量（張） | 買超量 ÷ 成交量百分比 | 星等 | 股本占比 |
 |---|---:|---|---|---|---:|---:|---:|---:|---:|:---:|---:|
-| 上櫃 | 1 | 1815 | 富喬 | ordinary_stock | 113.5 | +9.66% | 10450 | 48467.904 | 21.56% | ★★★★★ | 1.7000% |
-| 上櫃 | 2 | 3105 | 穩懋 | ordinary_stock | 488.5 | +9.90% | 5835 | 26581.008 | 21.95% | ★★★★★ | 1.3764% |
-| 上櫃 | 3 | 5314 | 世紀* | ordinary_stock | 21 | +6.06% | 3333 | 31639.337 | 10.53% | ★★★ | 0.2770% |
-| 上櫃 | 4 | 00679B | 元大美債20年 | bond_etf | 26.37 | -0.60% | 2385 | 11181.269 | 21.33% | ★★★★★ | 0.0415% |
-| 上櫃 | 5 | 8358 | 金居 | ordinary_stock | 287 | +9.96% | 2175 | 6981.937 | 31.15% | ★★★★★ | 0.8611% |
-| 上櫃 | 6 | 1785 | 光洋科 | ordinary_stock | 84.3 | +7.39% | 2070 | 6939.812 | 29.83% | ★★★★★ | 0.3473% |
-| 上櫃 | 7 | 00937B | 群益ESG投等債20+ | bond_etf | 14.24 | -0.14% | 2062 | 33253.964 | 6.20% | ★★ | 0.0128% |
-| 上櫃 | 8 | 6182 | 合晶 | ordinary_stock | 69 | +9.00% | 1586 | 30758.751 | 5.16% | ★★ | 0.2481% |
-| 上櫃 | 9 | 6147 | 頎邦 | ordinary_stock | 139.5 | +7.72% | 1481 | 18008.079 | 8.22% | ★★ | 0.1989% |
-| 上櫃 | 10 | 8069 | 元太 | ordinary_stock | 128.5 | +3.21% | 1443 | 100800.301 | 1.43% | ★ | 0.1249% |
-| 上櫃 | 11 | 00687B | 國泰20年美債 | bond_etf | 27.68 | -0.50% | 1378 | 7197.009 | 19.15% | ★★★★ | 0.0362% |
-| 上櫃 | 12 | 3374 | 精材 | ordinary_stock | 362.5 | +9.68% | 1226 | 14908.51 | 8.22% | ★★ | 0.4518% |
-| 上櫃 | 13 | 8299 | 群聯 | ordinary_stock | 1735 | +9.81% | 1206 | 5680.641 | 21.23% | ★★★★★ | 0.5446% |
-| 上櫃 | 14 | 3691 | 碩禾 | ordinary_stock | 125 | +9.65% | 1170 | 5872.898 | 19.92% | ★★★★ | 1.1484% |
-| 上櫃 | 15 | 3293 | 鈊象 | ordinary_stock | 810 | +3.71% | 1111 | 2760.944 | 40.24% | ★★★★★ | 0.3942% |
+| 上櫃 | 1 | 1815 | 富喬 | ordinary_stock | 132.5 | +9.96% | 14549 | 95351.871 | 15.26% | ★★★★ | 2.3671% |
+| 上櫃 | 2 | 6190 | 萬泰科 | ordinary_stock | 79.2 | +10.00% | 5422 | 20360.573 | 26.63% | ★★★★★ | 2.7426% |
+| 上櫃 | 3 | 6182 | 合晶 | ordinary_stock | 74.1 | +4.81% | 3950 | 18919.738 | 20.88% | ★★★★★ | 0.6174% |
+| 上櫃 | 4 | 6274 | 台燿 | ordinary_stock | 862 | +9.95% | 3504 | 20747.276 | 16.89% | ★★★★ | 1.1699% |
+| 上櫃 | 5 | 3105 | 穩懋 | ordinary_stock | 612 | +8.51% | 3116 | 54484.03 | 5.72% | ★★ | 0.7350% |
+| 上櫃 | 6 | 00937B | 群益ESG投等債20+ | bond_etf | 14.2 | +0.35% | 3096 | 26146.467 | 11.84% | ★★★ | 0.0192% |
+| 上櫃 | 7 | 6148 | 驊宏資 | ordinary_stock | 52.4 | +9.97% | 3057 | 8219.877 | 37.19% | ★★★★★ | 6.5596% |
+| 上櫃 | 8 | 5351 | 鈺創 | ordinary_stock | 99.6 | +5.84% | 2085 | 11922.728 | 17.49% | ★★★★ | 0.6336% |
+| 上櫃 | 9 | 8069 | 元太 | ordinary_stock | 128.5 | +4.47% | 1997 | 12883.385 | 15.50% | ★★★★ | 0.1729% |
+| 上櫃 | 10 | 4979 | 華星光 | ordinary_stock | 334 | +9.87% | 1628 | 7250.196 | 22.45% | ★★★★★ | 1.1368% |
+| 上櫃 | 11 | 6173 | 信昌電 | ordinary_stock | 193.5 | +9.94% | 1443 | 6548.585 | 22.04% | ★★★★★ | 0.8967% |
+| 上櫃 | 12 | 3264 | 欣銓 | ordinary_stock | 183 | +4.57% | 1236 | 10564.98 | 11.70% | ★★★ | 0.2522% |
+| 上櫃 | 13 | 4903 | 聯光通 | ordinary_stock | 44.3 | +9.93% | 974 | 3738.167 | 26.06% | ★★★★★ | 0.9246% |
+| 上櫃 | 14 | 1569 | 濱川 | ordinary_stock | 89.9 | +9.90% | 931 | 6168.448 | 15.09% | ★★★★ | 0.6454% |
+| 上櫃 | 15 | 6488 | 環球晶 | ordinary_stock | 602 | +6.55% | 925 | 8401.774 | 11.01% | ★★★ | 0.1752% |
 
 ### 上櫃證據與分母稽核
 
 | 代碼 | 證據狀態 | 排行日期 | 行情日期 | 分母日期 | 排行來源 | 行情來源 | 分母來源 |
 |---|---|---|---|---|---|---|---|
-| 1815 | 已確認 | 2026-11-30 | 2026-11-30 | 2026-11-30 | https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgk.djhtm?A=F&B=1&C=1 | https://www.tpex.org.tw/openapi/v1/tpex_mainboard_daily_close_quotes | TPEx Capitals |
-| 3105 | 已確認 | 2026-11-30 | 2026-11-30 | 2026-11-30 | https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgk.djhtm?A=F&B=1&C=1 | https://www.tpex.org.tw/openapi/v1/tpex_mainboard_daily_close_quotes | TPEx Capitals |
-| 5314 | 已確認 | 2026-11-30 | 2026-11-30 | 2026-11-30 | https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgk.djhtm?A=F&B=1&C=1 | https://www.tpex.org.tw/openapi/v1/tpex_mainboard_daily_close_quotes | TPEx Capitals |
-| 00679B | 已確認 | 2026-11-30 | 2026-11-30 | 2026-11-30 | https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgk.djhtm?A=F&B=1&C=1 | https://www.tpex.org.tw/openapi/v1/tpex_mainboard_daily_close_quotes | TPEx Capitals |
-| 8358 | 已確認 | 2026-11-30 | 2026-11-30 | 2026-11-30 | https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgk.djhtm?A=F&B=1&C=1 | https://www.tpex.org.tw/openapi/v1/tpex_mainboard_daily_close_quotes | TPEx Capitals |
-| 1785 | 已確認 | 2026-11-30 | 2026-11-30 | 2026-11-30 | https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgk.djhtm?A=F&B=1&C=1 | https://www.tpex.org.tw/openapi/v1/tpex_mainboard_daily_close_quotes | TPEx Capitals |
-| 00937B | 已確認 | 2026-11-30 | 2026-11-30 | 2026-11-30 | https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgk.djhtm?A=F&B=1&C=1 | https://www.tpex.org.tw/openapi/v1/tpex_mainboard_daily_close_quotes | TPEx Capitals |
-| 6182 | 已確認 | 2026-11-30 | 2026-11-30 | 2026-11-30 | https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgk.djhtm?A=F&B=1&C=1 | https://www.tpex.org.tw/openapi/v1/tpex_mainboard_daily_close_quotes | TPEx Capitals |
-| 6147 | 已確認 | 2026-11-30 | 2026-11-30 | 2026-11-30 | https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgk.djhtm?A=F&B=1&C=1 | https://www.tpex.org.tw/openapi/v1/tpex_mainboard_daily_close_quotes | TPEx Capitals |
-| 8069 | 已確認 | 2026-11-30 | 2026-11-30 | 2026-11-30 | https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgk.djhtm?A=F&B=1&C=1 | https://www.tpex.org.tw/openapi/v1/tpex_mainboard_daily_close_quotes | TPEx Capitals |
-| 00687B | 已確認 | 2026-11-30 | 2026-11-30 | 2026-11-30 | https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgk.djhtm?A=F&B=1&C=1 | https://www.tpex.org.tw/openapi/v1/tpex_mainboard_daily_close_quotes | TPEx Capitals |
-| 3374 | 已確認 | 2026-11-30 | 2026-11-30 | 2026-11-30 | https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgk.djhtm?A=F&B=1&C=1 | https://www.tpex.org.tw/openapi/v1/tpex_mainboard_daily_close_quotes | TPEx Capitals |
-| 8299 | 已確認 | 2026-11-30 | 2026-11-30 | 2026-11-30 | https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgk.djhtm?A=F&B=1&C=1 | https://www.tpex.org.tw/openapi/v1/tpex_mainboard_daily_close_quotes | TPEx Capitals |
-| 3691 | 已確認 | 2026-11-30 | 2026-11-30 | 2026-11-30 | https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgk.djhtm?A=F&B=1&C=1 | https://www.tpex.org.tw/openapi/v1/tpex_mainboard_daily_close_quotes | TPEx Capitals |
-| 3293 | 已確認 | 2026-11-30 | 2026-11-30 | 2026-11-30 | https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgk.djhtm?A=F&B=1&C=1 | https://www.tpex.org.tw/openapi/v1/tpex_mainboard_daily_close_quotes | TPEx Capitals |
+| 1815 | 已確認 | 2026-12-03 | 2026-12-03 | 2026-12-03 | https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgk.djhtm?A=F&B=1&C=1 | https://www.tpex.org.tw/openapi/v1/tpex_mainboard_daily_close_quotes | TPEx Capitals |
+| 6190 | 已確認 | 2026-12-03 | 2026-12-03 | 2026-12-03 | https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgk.djhtm?A=F&B=1&C=1 | https://www.tpex.org.tw/openapi/v1/tpex_mainboard_daily_close_quotes | TPEx Capitals |
+| 6182 | 已確認 | 2026-12-03 | 2026-12-03 | 2026-12-03 | https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgk.djhtm?A=F&B=1&C=1 | https://www.tpex.org.tw/openapi/v1/tpex_mainboard_daily_close_quotes | TPEx Capitals |
+| 6274 | 已確認 | 2026-12-03 | 2026-12-03 | 2026-12-03 | https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgk.djhtm?A=F&B=1&C=1 | https://www.tpex.org.tw/openapi/v1/tpex_mainboard_daily_close_quotes | TPEx Capitals |
+| 3105 | 已確認 | 2026-12-03 | 2026-12-03 | 2026-12-03 | https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgk.djhtm?A=F&B=1&C=1 | https://www.tpex.org.tw/openapi/v1/tpex_mainboard_daily_close_quotes | TPEx Capitals |
+| 00937B | 已確認 | 2026-12-03 | 2026-12-03 | 2026-12-03 | https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgk.djhtm?A=F&B=1&C=1 | https://www.tpex.org.tw/openapi/v1/tpex_mainboard_daily_close_quotes | TPEx Capitals |
+| 6148 | 已確認 | 2026-12-03 | 2026-12-03 | 2026-12-03 | https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgk.djhtm?A=F&B=1&C=1 | https://www.tpex.org.tw/openapi/v1/tpex_mainboard_daily_close_quotes | TPEx Capitals |
+| 5351 | 已確認 | 2026-12-03 | 2026-12-03 | 2026-12-03 | https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgk.djhtm?A=F&B=1&C=1 | https://www.tpex.org.tw/openapi/v1/tpex_mainboard_daily_close_quotes | TPEx Capitals |
+| 8069 | 已確認 | 2026-12-03 | 2026-12-03 | 2026-12-03 | https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgk.djhtm?A=F&B=1&C=1 | https://www.tpex.org.tw/openapi/v1/tpex_mainboard_daily_close_quotes | TPEx Capitals |
+| 4979 | 已確認 | 2026-12-03 | 2026-12-03 | 2026-12-03 | https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgk.djhtm?A=F&B=1&C=1 | https://www.tpex.org.tw/openapi/v1/tpex_mainboard_daily_close_quotes | TPEx Capitals |
+| 6173 | 已確認 | 2026-12-03 | 2026-12-03 | 2026-12-03 | https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgk.djhtm?A=F&B=1&C=1 | https://www.tpex.org.tw/openapi/v1/tpex_mainboard_daily_close_quotes | TPEx Capitals |
+| 3264 | 已確認 | 2026-12-03 | 2026-12-03 | 2026-12-03 | https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgk.djhtm?A=F&B=1&C=1 | https://www.tpex.org.tw/openapi/v1/tpex_mainboard_daily_close_quotes | TPEx Capitals |
+| 4903 | 已確認 | 2026-12-03 | 2026-12-03 | 2026-12-03 | https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgk.djhtm?A=F&B=1&C=1 | https://www.tpex.org.tw/openapi/v1/tpex_mainboard_daily_close_quotes | TPEx Capitals |
+| 1569 | 已確認 | 2026-12-03 | 2026-12-03 | 2026-12-03 | https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgk.djhtm?A=F&B=1&C=1 | https://www.tpex.org.tw/openapi/v1/tpex_mainboard_daily_close_quotes | TPEx Capitals |
+| 6488 | 已確認 | 2026-12-03 | 2026-12-03 | 2026-12-03 | https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgk.djhtm?A=F&B=1&C=1 | https://www.tpex.org.tw/openapi/v1/tpex_mainboard_daily_close_quotes | TPEx Capitals |
 
 ## 覆蓋檢查
 
